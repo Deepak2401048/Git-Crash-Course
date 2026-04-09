@@ -9,3 +9,6 @@ function sayMyname(){
 function isAbove18(){
     return age>=18;
 }
+function isBelow18(){
+    return age<=18;
+}
