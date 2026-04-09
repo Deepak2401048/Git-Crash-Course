@@ -15,5 +15,5 @@ function isBelow18(){
 
 function newFuctinos(){
     console.log("Deepak");
-    
+
 }
