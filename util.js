@@ -9,3 +9,8 @@ function newFeatures(){
     console.log("New Feature Added");
     
 }
+
+function newBranch(){
+    console.log("asdddafdhsdokhf");
+    
+}
