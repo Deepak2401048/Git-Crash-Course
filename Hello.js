@@ -3,6 +3,9 @@ const num=90;
 const names="Piyush Garg";
 
 function sayMyname(){
-    console.log('My Name is'+names);
+    console.log('My Name is'+name);
     
+}
+function isAbove18(){
+    return age>=18;
 }
