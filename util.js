@@ -14,3 +14,12 @@ function newBranch(){
     console.log("asdddafdhsdokhf");
     
 }
+for (let i = 1; i <= 5; i++) {
+    console.log(i);
+}
+
+let arr = [1, 2, 3];
+
+for (let value of arr) {
+    console.log(value);
+}
