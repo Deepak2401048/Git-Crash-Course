@@ -17,3 +17,5 @@ function newFuctinos(){
     console.log("Deepak");
 
 }
+
+let Hello="Myname is Deepak Kumar"
