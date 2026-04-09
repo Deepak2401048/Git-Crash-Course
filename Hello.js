@@ -12,3 +12,8 @@ function isAbove18(){
 function isBelow18(){
     return age<=18;
 }
+
+function newFuctinos(){
+    console.log("Deepak");
+    
+}
